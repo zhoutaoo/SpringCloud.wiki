@@ -1,2 +1,2 @@
 
-![交流群](https://user-images.githubusercontent.com/3946731/68069568-87685d00-fd9c-11e9-89e9-8de8cb4d9298.jpeg)
+![交流群](https://user-images.githubusercontent.com/3946731/68361777-13dd9b80-0160-11ea-80a0-2cc8a318b1d9.jpg)
